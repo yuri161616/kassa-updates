@@ -1,12 +1,12 @@
 {
-    "version":  "19.0.1.40.157",
-    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.157/kassa_repair-19.0.1.40.157.zip",
-    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/795767422",
-    "sha256":  "aeea75e89589b3197284e89a82d1cf0648de5ecdcd4821bc257ab4b4d68392db",
-    "size":  11974193,
-    "commit":  "1090cb0ec0c7d152e114f92316c7c0fab0db03c1",
-    "files_digest":  "7bd9fa4bd2d4540a3750917bd52a92e6862ac7c6d782d99e8839a25688f4a4c6",
+    "version":  "19.0.1.40.158",
+    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.158/kassa_repair-19.0.1.40.158.zip",
+    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/812682875",
+    "sha256":  "6243790ee793512ebc006103d6d0d0bfd73f2c85406b8dfd34a604b0d65f57b9",
+    "size":  11984048,
+    "commit":  "a4ce87d374e43550b2bb081777e4341753f4fb7d",
+    "files_digest":  "8889300099f370fb525aa9766b9a56fd0a68b87079576c0b4c20997df43f0be7",
     "required":  false,
-    "notes_he":  "מעבר מקופה ישנה: עלות המוצר נשמרת ללא מע״מ, מספר המוצר הישן הופך לקוד ולברקוד פנימי, ובקבלת תיקון מכשיר שנמכר בקופה הישנה מזוהה לפי IMEI. חלון האחריות מציג רכישות של כל הכרטיסים שעל אותו טלפון. הסימון ״מסמך ממוחשב״ מופיע על הקבלה.",
-    "published":  "2026-11-26T12:21:04Z"
+    "notes_he":  "הדפסה: הקבלה יוצאת במדפסת ברירת המחדל של Windows ולא נפתח חלון של שמירת קובץ. במדור מדפסת מוצגות המדפסות שמותקנות במחשב, עם אזהרה כשאין מדפסת אמיתית. טופס קבלת מכשיר לתיקון וטופס טרייד-אין מודפסים. אחרי העדכון יש לסגור את הקופה ולפתוח אותה שוב מהסמל MAXIMA.",
+    "published":  "2026-11-30T12:54:34Z"
 }
