@@ -1,12 +1,12 @@
 {
-    "version":  "19.0.1.40.158",
-    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.158/kassa_repair-19.0.1.40.158.zip",
-    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/812682875",
-    "sha256":  "6243790ee793512ebc006103d6d0d0bfd73f2c85406b8dfd34a604b0d65f57b9",
-    "size":  11984048,
-    "commit":  "a4ce87d374e43550b2bb081777e4341753f4fb7d",
-    "files_digest":  "8889300099f370fb525aa9766b9a56fd0a68b87079576c0b4c20997df43f0be7",
+    "version":  "19.0.1.40.159",
+    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.159/kassa_repair-19.0.1.40.159.zip",
+    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/812957866",
+    "sha256":  "0a54170c09065bdafb8a365a8e0d095ea60a22e87a5932ba955392bc70137486",
+    "size":  11997139,
+    "commit":  "5cd5ac6d58852a73117a632c3d1009ce139cbc97",
+    "files_digest":  "abcfde07cb51406387c1f7be869a76ccf4ec909cac04c6e86d05d7c7e36a7660",
     "required":  false,
-    "notes_he":  "הדפסה: הקבלה יוצאת במדפסת ברירת המחדל של Windows ולא נפתח חלון של שמירת קובץ. במדור מדפסת מוצגות המדפסות שמותקנות במחשב, עם אזהרה כשאין מדפסת אמיתית. טופס קבלת מכשיר לתיקון וטופס טרייד-אין מודפסים. אחרי העדכון יש לסגור את הקופה ולפתוח אותה שוב מהסמל MAXIMA.",
-    "published":  "2026-11-30T12:54:34Z"
+    "notes_he":  "הדפסה: כפתור „בדיקת הדפסה” במדור מדפסת מציג עכשיו לאן הדף הלך באמת — מאיזה סמל נפתחה הקופה, מהי מדפסת ברירת המחדל ב-Windows ולאיזו מדפסת הגיע דף הבדיקה. הגדרות הדפסה וקבלה שנשמרו פועלות מיד, בלי לסגור משמרת. רשימת המדפסות מוצגת בכל אופן הדפסה. אחרי העדכון יש לסגור את הקופה ולפתוח אותה שוב מהסמל MAXIMA.",
+    "published":  "2026-11-30T14:12:07Z"
 }
