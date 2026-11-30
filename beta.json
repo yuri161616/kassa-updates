@@ -1,12 +1,12 @@
 {
-    "version":  "19.0.1.40.159",
-    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.159/kassa_repair-19.0.1.40.159.zip",
-    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/812957866",
-    "sha256":  "0a54170c09065bdafb8a365a8e0d095ea60a22e87a5932ba955392bc70137486",
-    "size":  11997139,
-    "commit":  "5cd5ac6d58852a73117a632c3d1009ce139cbc97",
-    "files_digest":  "abcfde07cb51406387c1f7be869a76ccf4ec909cac04c6e86d05d7c7e36a7660",
+    "version":  "19.0.1.40.160",
+    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.160/kassa_repair-19.0.1.40.160.zip",
+    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/813116271",
+    "sha256":  "687b877a7fad71e0188d35f1c6b44183928a69119b750c2cb6189a37170755f2",
+    "size":  12012027,
+    "commit":  "f7b27796fbc53c6675431d796bd1aff8590382bd",
+    "files_digest":  "d8f83f61bbc4a7e042da28d9cd2bddc8208ae8337a914eadd15d68217d1f289d",
     "required":  false,
-    "notes_he":  "הדפסה: כפתור „בדיקת הדפסה” במדור מדפסת מציג עכשיו לאן הדף הלך באמת — מאיזה סמל נפתחה הקופה, מהי מדפסת ברירת המחדל ב-Windows ולאיזו מדפסת הגיע דף הבדיקה. הגדרות הדפסה וקבלה שנשמרו פועלות מיד, בלי לסגור משמרת. רשימת המדפסות מוצגת בכל אופן הדפסה. אחרי העדכון יש לסגור את הקופה ולפתוח אותה שוב מהסמל MAXIMA.",
-    "published":  "2026-11-30T14:12:07Z"
+    "notes_he":  "הדפסה ישירה: במדור מדפסת נוסף אופן „מדפסת שאני בוחר כאן” — לוחצים על מדפסת הקבלות ברשימה, שומרים, והקופה מדפיסה ישירות אליה, בלי תלות בדפדפן ובברירת המחדל של Windows. אם חלון הקופה נפתח מסמל ישן, הקופה מודיעה על כך בפתיחה. אחרי העדכון יש לסגור את הקופה ולפתוח אותה שוב מהסמל MAXIMA.",
+    "published":  "2026-11-30T14:50:55Z"
 }
