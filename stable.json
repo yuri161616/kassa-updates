@@ -1,12 +1,12 @@
 {
-    "version":  "19.0.1.40.160",
-    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.160/kassa_repair-19.0.1.40.160.zip",
-    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/813116271",
-    "sha256":  "687b877a7fad71e0188d35f1c6b44183928a69119b750c2cb6189a37170755f2",
-    "size":  12012027,
-    "commit":  "f7b27796fbc53c6675431d796bd1aff8590382bd",
-    "files_digest":  "d8f83f61bbc4a7e042da28d9cd2bddc8208ae8337a914eadd15d68217d1f289d",
+    "version":  "19.0.1.40.162",
+    "url":  "https://github.com/yuri161616/kassa-updates/releases/download/v19.0.1.40.162/kassa_repair-19.0.1.40.162.zip",
+    "api_url":  "https://api.github.com/repos/yuri161616/kassa-updates/releases/assets/817751927",
+    "sha256":  "163bc620b13c95dbffac6050ca6cdd9c62da53498096a80acade9f720a791302",
+    "size":  12023499,
+    "commit":  "efa60365c1c79306d38f766730ace2c1ac6b42e9",
+    "files_digest":  "bff2d138ed724d9a0c33e066df9fbaa77742cfd13a1874aab1a4e1ddae118426",
     "required":  false,
-    "notes_he":  "הדפסה ישירה: במדור מדפסת נוסף אופן „מדפסת שאני בוחר כאן” — לוחצים על מדפסת הקבלות ברשימה, שומרים, והקופה מדפיסה ישירות אליה, בלי תלות בדפדפן ובברירת המחדל של Windows. אם חלון הקופה נפתח מסמל ישן, הקופה מודיעה על כך בפתיחה. אחרי העדכון יש לסגור את הקופה ולפתוח אותה שוב מהסמל MAXIMA.",
-    "published":  "2026-11-30T14:50:55Z"
+    "notes_he":  "מדפסת קבלות אוטומטית: הקופה מוצאת לבד את מדפסת הקבלות שמותקנת ב-Windows ואת רוחב הנייר שלה ומדפיסה ישירות אליה — אין מה להגדיר. קופות שהיו במצב „מדפסת רגילה של Windows” עוברות לבד למצב „אוטומטי”. לא נמצאה מדפסת — הקבלה נשלחת דרך הדפדפן, כמו קודם. לא יצאה קבלה אחרי העדכון? „הגדרות הקופה” ← „מדפסת” ← „מדפסת רגילה של Windows”. אחרי העדכון יש לסגור את הקופה ולפתוח אותה שוב מהסמל MAXIMA.",
+    "published":  "2026-12-01T14:23:00Z"
 }
